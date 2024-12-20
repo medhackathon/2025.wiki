@@ -12,3 +12,6 @@ The list of planned participants:
 |Mayumi Kamada|Kitasato University, Japan||
 |Soichi Ogishima|INGEM/ToMMo, Tohoku University, Japan||
 |Licht Toyo-oka|Toyama University of International Studies, Japan||
+|Peerut Chienwichai| Princess Srisavangavadhana College of Medicine, Chulabhorn Royal Academy, Thailand||
+|Pundharika Piboonsiri|Medical Life Sciences Institute, Thailand||
+|Mohammed Shafiul Mustak.B|Mangalore University||
