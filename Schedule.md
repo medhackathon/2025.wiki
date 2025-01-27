@@ -1,5 +1,3 @@
-*Schedule subject to change as appropriate.*
-
 ## Monday, 3rd February 2025
 - **09:00 - 10:00**: Pick up from Suvarnabhumi Airport (BKK)
 - **10:00 - 11:30**: Departure to Burapha University
