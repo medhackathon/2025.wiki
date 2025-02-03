@@ -26,7 +26,7 @@
 - **10:00 - 10:15**: Coffee Break (snack and beverage)
 - **10:15 - 12:00**: Roundtable Session for Genomic Data
   - **10:15 - 10:45**: Genome database in China - gnomAD China *(Dr. Xiao Li)*
-  - **10:45 - 11:15**: Genome databases in Japan - JoGo, JGA, TogoVar *(Dr. Toshiaki Katayama)*
+  - **10:45 - 11:15**: Genome databases in Japan - TogoVar, JGA, and JoGo *(Dr. Toshiaki Katayama)*
   - **11:15 - 11:45**: Introduction to the imputation servers in Japan *(Dr. Tsuyoshi Hachiya)*
 - **12:00 - 13:00**: Lunch
 - **13:00 - 13:15**: Introduction to the Hackathon and BioHackrXiv
