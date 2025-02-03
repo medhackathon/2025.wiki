@@ -9,7 +9,7 @@
 - **15:00 - 15:15**: Coffee Break (snack and beverage)
 - **15:15 - 19:30**: Genomic Projects in Asia
   - **15:15 - 15:45**: Genomics Thailand *(Dr. Sisades Tongsima)*
-  - **15:45 - 16:15**: Genomics Japan
+  - **15:45 - 16:15**: Genomics Japan *(Dr. Kenjiro Kosaki)*
   - **16:15 - 16:45**: Genomics Singapore 1 - GenomeAsia 100K Project *(Dr. Seik-Soon Khor)*
   - **16:45 - 17:15**: Genomics Singapore 2 - PRECISE project *(Dr. Shih Wee Seow)*
   - **17:15 - 17:30**: Coffee break (snack and beverage)
