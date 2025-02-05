@@ -58,14 +58,14 @@
   - **09:00 - 09:30**: Data Science and AI in Healthcare *(Asst. Prof. Wachiranun Sirikul)*
   - **09:30 - 10:00**: Knowledge graph and GA4GH cloud workstream *(Dr. Tazro Ohta)*
 - **10:00 - 10:15**: Coffee Break (snack and beverage)
-- **10:15 - 12:00**: Roundtable Session for additional topics (will be announced during the hackathon)
+- **10:15 - 12:00**: Day 3 BioBank data governance discussion
 - **12:00 - 13:00**: Lunch
-- **13:00 - 15:00**: Writethon
+- **13:00 - 15:00**: Presentation from each biobank and discusssion
 - **15:00 - 15:15**: Coffee Break (snack and beverage)
-- **15:15 - 16:30**: Writethon (Continue)
+- **15:15 - 18:00**: Writethon
 
 ## Friday, 7th February 2025
-- **09:00 - 10:30**: Wrap-up
+- **09:00 - 10:30**: Wrap-up (Day2)
 - **10:30 - 10:45**: Coffee Break (snack and beverage)
 - **10:45 - 11:15**: Closing Ceremony
 - **11:15 - 12:00**: Lunch
