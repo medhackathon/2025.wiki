@@ -63,7 +63,7 @@
 - **13:00 - 14:00**: Day 3 BioBank data governance discussion
 - **14:00 - 15:00**: Presentation from each biobank and discusssion
 - **15:00 - 15:15**: Coffee Break (snack and beverage)
-- **15:15 - 18:00**: Writethon
+- **15:15 - 18:00**: Hackathon
 
 ## Friday, 7th February 2025
 - **09:00 - 10:30**: Wrap-up (Presentation of Day2 activities)
