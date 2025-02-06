@@ -58,9 +58,10 @@
   - **09:00 - 09:30**: Data Science and AI in Healthcare *(Asst. Prof. Wachiranun Sirikul)*
   - **09:30 - 10:00**: Knowledge graph and GA4GH cloud workstream *(Dr. Tazro Ohta)*
 - **10:00 - 10:15**: Coffee Break (snack and beverage)
-- **10:15 - 12:00**: Day 3 BioBank data governance discussion
+- **10:15 - 12:00**: Hackathon
 - **12:00 - 13:00**: Lunch
-- **13:00 - 15:00**: Presentation from each biobank and discusssion
+- **13:00 - 14:00**: Day 3 BioBank data governance discussion
+- **14:00 - 15:00**: Presentation from each biobank and discusssion
 - **15:00 - 15:15**: Coffee Break (snack and beverage)
 - **15:15 - 18:00**: Writethon
 
