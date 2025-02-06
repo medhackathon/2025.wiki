@@ -65,7 +65,7 @@
 - **15:15 - 18:00**: Writethon
 
 ## Friday, 7th February 2025
-- **09:00 - 10:30**: Wrap-up (Day2)
+- **09:00 - 10:30**: Wrap-up (Presentation of Day2 activities)
 - **10:30 - 10:45**: Coffee Break (snack and beverage)
 - **10:45 - 11:15**: Closing Ceremony
 - **11:15 - 12:00**: Lunch
